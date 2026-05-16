@@ -1,16 +1,34 @@
-## Hi there 👋
+# NullVoidCore
 
-<!--
-**nullvoidcore/nullvoidcore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI systems, automation software, and scalable developer infrastructure.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- AI Systems
+- Developer Infrastructure
+- Automation Software
+- Realtime Architectures
+- Intelligent Tooling
+
+---
+
+## Principles
+
+- Build fast
+- Design systems
+- Optimize for leverage
+- Ship practical software
+
+---
+
+## Stack
+
+- Python
+- JavaScript
+- React
+- Node.js
+- Android
+- PostgreSQL
+- Supabase
